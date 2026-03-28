@@ -1,2 +1,2 @@
-# aula_git
-Aula de sábado letivo. Sobre git
+# Aula de sábado letivo. Sobre git
+## Git e Gitgub
